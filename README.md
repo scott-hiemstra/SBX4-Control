@@ -88,6 +88,9 @@ to PipeWire's default output through `pw-record`.
   and the last couple of seconds receding into the distance.
 - **Plasma**: flowing color fields; the bass drives broad waves, the treble
   fine ripples.
+- **Fractal**: a Julia set that morphs as the mids walk it around the
+  Mandelbrot set's edge; the bass pushes it toward breaking apart, beats zoom
+  in and flash, and the treble spins it and cycles its colors.
 
 Double-click or F11 for fullscreen, Escape to leave; the controls can hide
 themselves there. Space freezes the picture, T taps the tempo. Settings are

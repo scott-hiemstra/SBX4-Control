@@ -19,11 +19,12 @@ pub enum View {
     Tunnel,
     Landscape,
     Plasma,
+    Fractal,
 }
 
 impl View {
-    pub const ALL: [View; 7] =
-        [View::Bars, View::Spectrogram, View::Ring, View::Rhythm, View::Tunnel, View::Landscape, View::Plasma];
+    pub const ALL: [View; 8] =
+        [View::Bars, View::Spectrogram, View::Ring, View::Rhythm, View::Tunnel, View::Landscape, View::Plasma, View::Fractal];
 
     pub fn title(self) -> &'static str {
         match self {
@@ -34,6 +35,7 @@ impl View {
             View::Tunnel => "Frequency Tunnel",
             View::Landscape => "Spectrum Landscape",
             View::Plasma => "Plasma",
+            View::Fractal => "Fractal",
         }
     }
 }

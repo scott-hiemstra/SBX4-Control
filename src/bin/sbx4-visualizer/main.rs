@@ -83,7 +83,7 @@ impl Visualizer {
             .collect();
         let rhythm = RhythmView::new(prefs.clone());
         stack.add_named(&rhythm.widget, Some(View::Rhythm.title()));
-        let scenes: Vec<(View, Rc<SceneView>)> = [(View::Tunnel, Kind::Tunnel), (View::Landscape, Kind::Landscape), (View::Plasma, Kind::Plasma)]
+        let scenes: Vec<(View, Rc<SceneView>)> = [(View::Tunnel, Kind::Tunnel), (View::Landscape, Kind::Landscape), (View::Plasma, Kind::Plasma), (View::Fractal, Kind::Fractal)]
             .into_iter()
             .map(|(view, kind)| {
                 let scene = SceneView::new(kind, prefs.clone());
